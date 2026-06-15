@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kho Thẻ - ForgetMeNot</title>
+  <link rel="stylesheet" href="../css/khothe.css" />
+  <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+</head>
+<body>
+
+  <div class="app-container">
+    <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <div class="logo-book-icon">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <span class="logo-text">ForgetMeNot</span>
+                </div>
+            </div>
+
+            <nav class="sidebar-menu">
+                <a href="index.html" class="menu-item">
+                    <i class="fa-solid fa-house"></i>
+                    <span class="menu-text">Trang chủ</span>
+                </a>
+                <a href="khothe.html" class="menu-item active">
+    <i class="fa-solid fa-layer-group"></i>
+    <span class="menu-text">Kho thẻ của tôi</span>
+</a>
+                <a href="ontap.html" class="menu-item">
+                    <i class="fa-solid fa-book-open-reader"></i>
+                    <span class="menu-text">Ôn tập</span>
+                </a>
+                <a href="thongke.html" class="menu-item">
+                    <i class="fa-solid fa-chart-simple"></i>
+                    <span class="menu-text">Thống kê</span>
+                </a>
+                <a href="congdong.html" class="menu-item">
+                    <i class="fa-solid fa-users"></i>
+                    <span class="menu-text">Cộng đồng</span>
+                </a>
+                <a href="caidat.html" class="menu-item">
+                    <i class="fa-solid fa-gear"></i>
+                    <span class="menu-text">Cài đặt</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+
+    <div class="user-avatar">
+        <i class="fa-solid fa-user"></i>
+    </div>
+
+    <div class="user-info">
+        <p class="user-name" id="sidebarUserName"></p>
+        <p class="user-id" id="sidebarUserId"></p>
+    </div>
+
+</div>
+
+<div class="sidebar-motto">
+    <h4>🧠 Học Ít Nhưng</h4>
+    <p>Nhớ Lâu Hơn</p>
+</div>
+        </aside>
+
+    <section class="page">
+            <div class="page-header">
+                <div>
+                    <h1>Kho Thẻ</h1>
+                    <p class="page-subtitle">4 bộ thẻ</p>
+                </div>
+                <div class="page-actions">
+                    <button class="secondary-btn"><i class="fa-solid fa-magic"></i> AI Generate</button>
+                    <button class="primary-btn"><i class="fa-solid fa-plus"></i> Tạo bộ thẻ</button>
+                </div>
+            </div>
+
+            <div class="deck-container">
+
+
+            <div class="deck-card blue-deck">
+                <div class="deck-header">
+                    <div class="header-icons">
+                        <span class="folder-icon">📁</span>
+                        <span class="heart-icon">❤️</span>
+                    </div>
+                    <span class="menu-icon">⋮</span>
+                </div>
+
+                <div class="deck-content">
+                    <h2>Giải tích cơ bản</h2>
+                    <p>Các khái niệm cơ bản về giới hạn, đạo hàm và tích phân.</p>
+                    
+                    <div class="deck-stats">
+                        <span class="stat-item">🔵 4 thẻ</span>
+                        <span class="stat-item">⏱️ Học cuối: 1 phút trước</span>
+                    </div>
+
+                    <div class="deck-buttons">
+                        <button class="btn-outline">Xem thẻ</button>
+                        <button class="btn-blue">Luyện tập</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="deck-card green-deck">
+                <div class="deck-header">
+                    <div class="header-icons">
+                        <span class="folder-icon">📁</span>
+                        <span class="heart-icon">🤍</span>
+                    </div>
+                    <span class="menu-icon">⋮</span>
+                </div>
+
+                <div class="deck-content">
+                    <h2>Giao Tiếp Tiếng Anh</h2>
+                    <p>Những câu giao tiếp thông dụng hàng ngày.</p>
+                    
+                    <div class="deck-stats">
+                        <span class="stat-item">🟢 2 thẻ</span>
+                        <span class="stat-item">⏱️ Học cuối: 2 ngày trước</span>
+                    </div>
+
+                    <div class="deck-buttons">
+                        <button class="btn-outline">Xem thẻ</button>
+                        <button class="btn-green">Luyện tập</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="deck-card orange-deck">
+                <div class="deck-header">
+                    <div class="header-icons">
+                        <span class="folder-icon">📁</span>
+                        <span class="heart-icon">🤍</span>
+                    </div>
+                    <span class="menu-icon">⋮</span>
+                </div>
+
+                <div class="deck-content">
+                    <h2>Lịch sử Việt Nam</h2>
+                    <p>Các mốc kiến thức quan trọng.</p>
+                    
+                    <div class="deck-stats">
+                        <span class="stat-item">🟠 0 thẻ</span>
+                        <span class="stat-item">⏱️ Học cuối: Chưa học</span>
+                    </div>
+
+                    <div class="deck-buttons">
+                        <button class="btn-outline">Xem thẻ</button>
+                        <button class="btn-orange">Luyện tập</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        </section>
+    </div>
+</body>
+</html>
